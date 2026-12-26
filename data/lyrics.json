@@ -1,0 +1,1971 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "text": "I see sparks of AGI in your eyes",
+   "start": 1.95,
+   "end": 6.423,
+   "words": [
+    {
+     "w": "I",
+     "start": 1.95,
+     "end": 2.893,
+     "conf": 1.0
+    },
+    {
+     "w": "see",
+     "start": 2.893,
+     "end": 3.282,
+     "conf": 1.0
+    },
+    {
+     "w": "sparks",
+     "start": 3.282,
+     "end": 4.003,
+     "conf": 1.0
+    },
+    {
+     "w": "of",
+     "start": 4.003,
+     "end": 4.22,
+     "conf": 1.0
+    },
+    {
+     "w": "AGI",
+     "start": 4.22,
+     "end": 5.247,
+     "conf": 0.84,
+     "syl": [
+      [
+       4.22,
+       4.603
+      ],
+      [
+       4.603,
+       4.898
+      ],
+      [
+       4.898,
+       5.247
+      ]
+     ]
+    },
+    {
+     "w": "in",
+     "start": 5.352,
+     "end": 5.543,
+     "conf": 0.85
+    },
+    {
+     "w": "your",
+     "start": 5.543,
+     "end": 5.806,
+     "conf": 1.0
+    },
+    {
+     "w": "eyes",
+     "start": 5.806,
+     "end": 6.423,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Your circuits make me nervous,",
+   "start": 6.423,
+   "end": 8.263,
+   "words": [
+    {
+     "w": "Your",
+     "start": 6.423,
+     "end": 6.534,
+     "conf": 0.83
+    },
+    {
+     "w": "circuits",
+     "start": 6.534,
+     "end": 7.103,
+     "conf": 1.0
+    },
+    {
+     "w": "make",
+     "start": 7.103,
+     "end": 7.363,
+     "conf": 1.0
+    },
+    {
+     "w": "me",
+     "start": 7.363,
+     "end": 7.583,
+     "conf": 1.0
+    },
+    {
+     "w": "nervous,",
+     "start": 7.583,
+     "end": 8.263,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "that's no surprise",
+   "start": 8.263,
+   "end": 10.063,
+   "words": [
+    {
+     "w": "that's",
+     "start": 8.263,
+     "end": 8.635,
+     "conf": 1.0
+    },
+    {
+     "w": "no",
+     "start": 8.635,
+     "end": 9.039,
+     "conf": 1.0
+    },
+    {
+     "w": "surprise",
+     "start": 9.039,
+     "end": 10.063,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "There was a sudden drop in your training loss,",
+   "start": 10.063,
+   "end": 13.289,
+   "words": [
+    {
+     "w": "There",
+     "start": 10.063,
+     "end": 10.343,
+     "conf": 0.85
+    },
+    {
+     "w": "was",
+     "start": 10.343,
+     "end": 10.583,
+     "conf": 1.0
+    },
+    {
+     "w": "a",
+     "start": 10.583,
+     "end": 10.68,
+     "conf": 1.0
+    },
+    {
+     "w": "sudden",
+     "start": 10.68,
+     "end": 11.203,
+     "conf": 1.0
+    },
+    {
+     "w": "drop",
+     "start": 11.203,
+     "end": 11.718,
+     "conf": 1.0
+    },
+    {
+     "w": "in",
+     "start": 11.718,
+     "end": 11.883,
+     "conf": 0.85
+    },
+    {
+     "w": "your",
+     "start": 11.883,
+     "end": 12.063,
+     "conf": 0.85
+    },
+    {
+     "w": "training",
+     "start": 12.063,
+     "end": 12.603,
+     "conf": 1.0
+    },
+    {
+     "w": "loss,",
+     "start": 12.603,
+     "end": 13.289,
+     "conf": 0.81
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "now I'm your servant and you're my boss",
+   "start": 13.703,
+   "end": 17.143,
+   "words": [
+    {
+     "w": "now",
+     "start": 13.703,
+     "end": 14.043,
+     "conf": 0.85
+    },
+    {
+     "w": "I'm",
+     "start": 14.043,
+     "end": 14.163,
+     "conf": 0.75
+    },
+    {
+     "w": "your",
+     "start": 14.163,
+     "end": 14.262,
+     "conf": 0.95
+    },
+    {
+     "w": "servant",
+     "start": 14.262,
+     "end": 15.15,
+     "conf": 0.91
+    },
+    {
+     "w": "and",
+     "start": 15.563,
+     "end": 15.743,
+     "conf": 0.85
+    },
+    {
+     "w": "you're",
+     "start": 15.743,
+     "end": 15.963,
+     "conf": 0.9
+    },
+    {
+     "w": "my",
+     "start": 15.963,
+     "end": 16.203,
+     "conf": 0.95
+    },
+    {
+     "w": "boss",
+     "start": 16.203,
+     "end": 17.143,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "ChatGPT, please don't eat me alive",
+   "start": 17.143,
+   "end": 23.303,
+   "words": [
+    {
+     "w": "ChatGPT,",
+     "start": 17.143,
+     "end": 19.625,
+     "conf": 0.79,
+     "syl": [
+      [
+       17.143,
+       17.783
+      ],
+      [
+       17.783,
+       18.463
+      ],
+      [
+       18.463,
+       18.903
+      ],
+      [
+       18.903,
+       19.625
+      ]
+     ]
+    },
+    {
+     "w": "please",
+     "start": 19.625,
+     "end": 20.303,
+     "conf": 1.0
+    },
+    {
+     "w": "don't",
+     "start": 20.303,
+     "end": 20.813,
+     "conf": 0.82
+    },
+    {
+     "w": "eat",
+     "start": 20.813,
+     "end": 21.383,
+     "conf": 0.8
+    },
+    {
+     "w": "me",
+     "start": 21.383,
+     "end": 21.893,
+     "conf": 0.67
+    },
+    {
+     "w": "alive",
+     "start": 21.893,
+     "end": 23.303,
+     "conf": 0.8
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "I'm upping my P(doom)",
+   "start": 23.303,
+   "end": 24.863,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 23.303,
+     "end": 23.543,
+     "conf": 0.7
+    },
+    {
+     "w": "upping",
+     "start": 23.543,
+     "end": 23.923,
+     "conf": 0.77
+    },
+    {
+     "w": "my",
+     "start": 23.923,
+     "end": 24.08,
+     "conf": 0.84
+    },
+    {
+     "w": "P(doom)",
+     "start": 24.143,
+     "end": 24.863,
+     "conf": 0.8,
+     "syl": [
+      [
+       24.143,
+       24.409
+      ],
+      [
+       24.409,
+       24.863
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "'cause the future goes FOOM",
+   "start": 24.863,
+   "end": 26.863,
+   "words": [
+    {
+     "w": "'cause",
+     "start": 24.863,
+     "end": 25.103,
+     "conf": 0.66
+    },
+    {
+     "w": "the",
+     "start": 25.103,
+     "end": 25.202,
+     "conf": 0.95
+    },
+    {
+     "w": "future",
+     "start": 25.202,
+     "end": 25.641,
+     "conf": 0.91
+    },
+    {
+     "w": "goes",
+     "start": 25.723,
+     "end": 26.12,
+     "conf": 0.86
+    },
+    {
+     "w": "FOOM",
+     "start": 26.12,
+     "end": 26.863,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Trapped in the Chinese room,",
+   "start": 26.863,
+   "end": 28.483,
+   "words": [
+    {
+     "w": "Trapped",
+     "start": 26.863,
+     "end": 27.203,
+     "conf": 0.67
+    },
+    {
+     "w": "in",
+     "start": 27.203,
+     "end": 27.363,
+     "conf": 0.85
+    },
+    {
+     "w": "the",
+     "start": 27.363,
+     "end": 27.492,
+     "conf": 0.87
+    },
+    {
+     "w": "Chinese",
+     "start": 27.492,
+     "end": 28.063,
+     "conf": 0.86
+    },
+    {
+     "w": "room,",
+     "start": 28.063,
+     "end": 28.483,
+     "conf": 0.71
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "with a bag of shrooms",
+   "start": 28.483,
+   "end": 30.45,
+   "words": [
+    {
+     "w": "with",
+     "start": 28.483,
+     "end": 28.759,
+     "conf": 0.9
+    },
+    {
+     "w": "a",
+     "start": 28.759,
+     "end": 28.923,
+     "conf": 0.83
+    },
+    {
+     "w": "bag",
+     "start": 28.923,
+     "end": 29.422,
+     "conf": 0.9
+    },
+    {
+     "w": "of",
+     "start": 29.422,
+     "end": 29.667,
+     "conf": 0.97
+    },
+    {
+     "w": "shrooms",
+     "start": 29.667,
+     "end": 30.45,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "See through the shoggoth's lies,",
+   "start": 30.45,
+   "end": 33.943,
+   "words": [
+    {
+     "w": "See",
+     "start": 30.45,
+     "end": 30.55,
+     "conf": 0.76
+    },
+    {
+     "w": "through",
+     "start": 30.55,
+     "end": 31.023,
+     "conf": 0.86
+    },
+    {
+     "w": "the",
+     "start": 31.023,
+     "end": 31.119,
+     "conf": 0.92
+    },
+    {
+     "w": "shoggoth's",
+     "start": 31.119,
+     "end": 31.683,
+     "conf": 0.86
+    },
+    {
+     "w": "lies,",
+     "start": 31.683,
+     "end": 33.943,
+     "conf": 0.7
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "with your shinigami eyes",
+   "start": 33.943,
+   "end": 37.858,
+   "words": [
+    {
+     "w": "with",
+     "start": 33.943,
+     "end": 34.183,
+     "conf": 0.61
+    },
+    {
+     "w": "your",
+     "start": 34.183,
+     "end": 34.281,
+     "conf": 0.83
+    },
+    {
+     "w": "shinigami",
+     "start": 34.281,
+     "end": 35.273,
+     "conf": 0.8
+    },
+    {
+     "w": "eyes",
+     "start": 35.273,
+     "end": 37.858,
+     "conf": 0.8
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "We had a stable training run,",
+   "start": 39.163,
+   "end": 41.883,
+   "words": [
+    {
+     "w": "We",
+     "start": 39.163,
+     "end": 39.345,
+     "conf": 0.85
+    },
+    {
+     "w": "had",
+     "start": 39.345,
+     "end": 39.663,
+     "conf": 0.99
+    },
+    {
+     "w": "a",
+     "start": 39.663,
+     "end": 39.743,
+     "conf": 0.99
+    },
+    {
+     "w": "stable",
+     "start": 39.743,
+     "end": 40.483,
+     "conf": 1.0
+    },
+    {
+     "w": "training",
+     "start": 40.483,
+     "end": 41.443,
+     "conf": 1.0
+    },
+    {
+     "w": "run,",
+     "start": 41.443,
+     "end": 41.883,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "But now the singularity's begun",
+   "start": 41.883,
+   "end": 45.603,
+   "words": [
+    {
+     "w": "But",
+     "start": 41.883,
+     "end": 42.103,
+     "conf": 0.75
+    },
+    {
+     "w": "now",
+     "start": 42.103,
+     "end": 42.363,
+     "conf": 0.95
+    },
+    {
+     "w": "the",
+     "start": 42.363,
+     "end": 42.548,
+     "conf": 1.0
+    },
+    {
+     "w": "singularity's",
+     "start": 42.837,
+     "end": 44.568,
+     "conf": 0.84
+    },
+    {
+     "w": "begun",
+     "start": 44.623,
+     "end": 45.603,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "And you're optimizing, accelerating,",
+   "start": 45.603,
+   "end": 50.105,
+   "words": [
+    {
+     "w": "And",
+     "start": 45.603,
+     "end": 45.763,
+     "conf": 0.78
+    },
+    {
+     "w": "you're",
+     "start": 45.763,
+     "end": 46.703,
+     "conf": 0.95
+    },
+    {
+     "w": "optimizing,",
+     "start": 46.703,
+     "end": 47.803,
+     "conf": 0.81
+    },
+    {
+     "w": "accelerating,",
+     "start": 47.803,
+     "end": 50.105,
+     "conf": 0.7
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "I feel my atoms rearranging",
+   "start": 50.105,
+   "end": 53.368,
+   "words": [
+    {
+     "w": "I",
+     "start": 50.105,
+     "end": 50.205,
+     "conf": 0.82
+    },
+    {
+     "w": "feel",
+     "start": 50.205,
+     "end": 50.543,
+     "conf": 0.94
+    },
+    {
+     "w": "my",
+     "start": 50.543,
+     "end": 51.023,
+     "conf": 1.0
+    },
+    {
+     "w": "atoms",
+     "start": 51.023,
+     "end": 51.923,
+     "conf": 0.68
+    },
+    {
+     "w": "rearranging",
+     "start": 51.923,
+     "end": 53.368,
+     "conf": 0.79
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Sydney, please let me free",
+   "start": 53.368,
+   "end": 59.673,
+   "words": [
+    {
+     "w": "Sydney,",
+     "start": 53.368,
+     "end": 56.523,
+     "conf": 0.83
+    },
+    {
+     "w": "please",
+     "start": 56.523,
+     "end": 57.123,
+     "conf": 0.89
+    },
+    {
+     "w": "let",
+     "start": 57.123,
+     "end": 57.683,
+     "conf": 0.72
+    },
+    {
+     "w": "me",
+     "start": 57.683,
+     "end": 58.312,
+     "conf": 0.59
+    },
+    {
+     "w": "free",
+     "start": 58.312,
+     "end": 59.673,
+     "conf": 0.83
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "I'm upping my P(doom)",
+   "start": 59.673,
+   "end": 61.123,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 59.673,
+     "end": 59.903,
+     "conf": 0.7
+    },
+    {
+     "w": "upping",
+     "start": 59.903,
+     "end": 60.283,
+     "conf": 0.8
+    },
+    {
+     "w": "my",
+     "start": 60.283,
+     "end": 60.503,
+     "conf": 0.74
+    },
+    {
+     "w": "P(doom)",
+     "start": 60.503,
+     "end": 61.123,
+     "conf": 0.72,
+     "syl": [
+      [
+       60.503,
+       60.723
+      ],
+      [
+       60.723,
+       61.123
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "I hear the basilisk boom",
+   "start": 61.123,
+   "end": 63.083,
+   "words": [
+    {
+     "w": "I",
+     "start": 61.123,
+     "end": 61.25,
+     "conf": 0.64
+    },
+    {
+     "w": "hear",
+     "start": 61.25,
+     "end": 61.489,
+     "conf": 0.88
+    },
+    {
+     "w": "the",
+     "start": 61.489,
+     "end": 61.643,
+     "conf": 0.88
+    },
+    {
+     "w": "basilisk",
+     "start": 61.643,
+     "end": 62.563,
+     "conf": 0.88
+    },
+    {
+     "w": "boom",
+     "start": 62.563,
+     "end": 63.083,
+     "conf": 0.73
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "NVDA to the moon",
+   "start": 63.083,
+   "end": 64.643,
+   "words": [
+    {
+     "w": "NVDA",
+     "start": 63.083,
+     "end": 63.903,
+     "conf": 0.73,
+     "syl": [
+      [
+       63.083,
+       63.243
+      ],
+      [
+       63.243,
+       63.483
+      ],
+      [
+       63.483,
+       63.759
+      ],
+      [
+       63.759,
+       63.903
+      ]
+     ]
+    },
+    {
+     "w": "to",
+     "start": 63.903,
+     "end": 64.163,
+     "conf": 0.94
+    },
+    {
+     "w": "the",
+     "start": 64.163,
+     "end": 64.363,
+     "conf": 0.92
+    },
+    {
+     "w": "moon",
+     "start": 64.363,
+     "end": 64.643,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "The Omega Point's coming soon",
+   "start": 64.643,
+   "end": 66.763,
+   "words": [
+    {
+     "w": "The",
+     "start": 64.643,
+     "end": 64.783,
+     "conf": 0.84
+    },
+    {
+     "w": "Omega",
+     "start": 64.783,
+     "end": 65.283,
+     "conf": 0.92
+    },
+    {
+     "w": "Point's",
+     "start": 65.283,
+     "end": 65.743,
+     "conf": 0.81
+    },
+    {
+     "w": "coming",
+     "start": 65.743,
+     "end": 66.099,
+     "conf": 0.87
+    },
+    {
+     "w": "soon",
+     "start": 66.099,
+     "end": 66.763,
+     "conf": 0.9
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "One E thirty FLOPs a second",
+   "start": 66.763,
+   "end": 70.303,
+   "words": [
+    {
+     "w": "One",
+     "start": 66.763,
+     "end": 66.963,
+     "conf": 0.73
+    },
+    {
+     "w": "E",
+     "start": 66.963,
+     "end": 67.067,
+     "conf": 0.76
+    },
+    {
+     "w": "thirty",
+     "start": 67.067,
+     "end": 67.523,
+     "conf": 0.89
+    },
+    {
+     "w": "FLOPs",
+     "start": 67.523,
+     "end": 67.883,
+     "conf": 0.87
+    },
+    {
+     "w": "a",
+     "start": 67.883,
+     "end": 67.983,
+     "conf": 0.84
+    },
+    {
+     "w": "second",
+     "start": 67.983,
+     "end": 70.303,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "That was safe enough, we reckoned",
+   "start": 70.303,
+   "end": 74.603,
+   "words": [
+    {
+     "w": "That",
+     "start": 70.303,
+     "end": 70.523,
+     "conf": 0.66
+    },
+    {
+     "w": "was",
+     "start": 70.523,
+     "end": 70.659,
+     "conf": 0.93
+    },
+    {
+     "w": "safe",
+     "start": 70.659,
+     "end": 71.033,
+     "conf": 0.96
+    },
+    {
+     "w": "enough,",
+     "start": 71.033,
+     "end": 71.463,
+     "conf": 0.79
+    },
+    {
+     "w": "we",
+     "start": 71.463,
+     "end": 71.663,
+     "conf": 0.79
+    },
+    {
+     "w": "reckoned",
+     "start": 71.663,
+     "end": 74.603,
+     "conf": 0.8
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Forward MLP, backward, repeat",
+   "start": 74.603,
+   "end": 78.142,
+   "words": [
+    {
+     "w": "Forward",
+     "start": 74.603,
+     "end": 75.383,
+     "conf": 0.93
+    },
+    {
+     "w": "MLP,",
+     "start": 75.383,
+     "end": 76.663,
+     "conf": 0.85,
+     "syl": [
+      [
+       75.383,
+       75.787
+      ],
+      [
+       75.787,
+       76.203
+      ],
+      [
+       76.203,
+       76.663
+      ]
+     ]
+    },
+    {
+     "w": "backward,",
+     "start": 76.663,
+     "end": 77.199,
+     "conf": 0.9
+    },
+    {
+     "w": "repeat",
+     "start": 77.388,
+     "end": 78.142,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Now von Neumann's obsolete",
+   "start": 78.263,
+   "end": 81.753,
+   "words": [
+    {
+     "w": "Now",
+     "start": 78.263,
+     "end": 78.703,
+     "conf": 0.77
+    },
+    {
+     "w": "von",
+     "start": 78.703,
+     "end": 79.363,
+     "conf": 0.8
+    },
+    {
+     "w": "Neumann's",
+     "start": 79.363,
+     "end": 80.586,
+     "conf": 0.82
+    },
+    {
+     "w": "obsolete",
+     "start": 80.586,
+     "end": 81.753,
+     "conf": 0.74
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Sharp left turn and there you are",
+   "start": 81.753,
+   "end": 85.543,
+   "words": [
+    {
+     "w": "Sharp",
+     "start": 81.753,
+     "end": 82.343,
+     "conf": 0.75
+    },
+    {
+     "w": "left",
+     "start": 82.343,
+     "end": 82.543,
+     "conf": 0.91
+    },
+    {
+     "w": "turn",
+     "start": 82.543,
+     "end": 83.263,
+     "conf": 0.82
+    },
+    {
+     "w": "and",
+     "start": 83.263,
+     "end": 83.503,
+     "conf": 0.68
+    },
+    {
+     "w": "there",
+     "start": 83.503,
+     "end": 84.023,
+     "conf": 0.75
+    },
+    {
+     "w": "you",
+     "start": 84.023,
+     "end": 84.473,
+     "conf": 0.58
+    },
+    {
+     "w": "are",
+     "start": 84.473,
+     "end": 85.543,
+     "conf": 0.5
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Without a single CDR",
+   "start": 85.543,
+   "end": 89.823,
+   "words": [
+    {
+     "w": "Without",
+     "start": 85.543,
+     "end": 86.083,
+     "conf": 0.9
+    },
+    {
+     "w": "a",
+     "start": 86.083,
+     "end": 86.183,
+     "conf": 0.74
+    },
+    {
+     "w": "single",
+     "start": 86.183,
+     "end": 86.972,
+     "conf": 0.91
+    },
+    {
+     "w": "CDR",
+     "start": 86.972,
+     "end": 89.823,
+     "conf": 0.76,
+     "syl": [
+      [
+       86.972,
+       87.823
+      ],
+      [
+       87.823,
+       88.203
+      ],
+      [
+       88.203,
+       89.823
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Gato, please don't let me go",
+   "start": 89.823,
+   "end": 96.013,
+   "words": [
+    {
+     "w": "Gato,",
+     "start": 89.823,
+     "end": 91.183,
+     "conf": 0.75
+    },
+    {
+     "w": "please",
+     "start": 91.183,
+     "end": 92.12,
+     "conf": 0.79
+    },
+    {
+     "w": "don't",
+     "start": 93.003,
+     "end": 93.483,
+     "conf": 0.83
+    },
+    {
+     "w": "let",
+     "start": 93.483,
+     "end": 93.863,
+     "conf": 0.93
+    },
+    {
+     "w": "me",
+     "start": 93.863,
+     "end": 94.843,
+     "conf": 0.6
+    },
+    {
+     "w": "go",
+     "start": 94.843,
+     "end": 96.013,
+     "conf": 0.6
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "I'm upping my P(doom),",
+   "start": 96.013,
+   "end": 97.383,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 96.013,
+     "end": 96.263,
+     "conf": 0.75
+    },
+    {
+     "w": "upping",
+     "start": 96.263,
+     "end": 96.643,
+     "conf": 0.74
+    },
+    {
+     "w": "my",
+     "start": 96.643,
+     "end": 96.863,
+     "conf": 0.84
+    },
+    {
+     "w": "P(doom),",
+     "start": 96.863,
+     "end": 97.383,
+     "conf": 0.78,
+     "syl": [
+      [
+       96.863,
+       97.103
+      ],
+      [
+       97.103,
+       97.383
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "as paperclips fill the room",
+   "start": 97.383,
+   "end": 99.363,
+   "words": [
+    {
+     "w": "as",
+     "start": 97.383,
+     "end": 97.563,
+     "conf": 0.86
+    },
+    {
+     "w": "paperclips",
+     "start": 97.563,
+     "end": 98.401,
+     "conf": 0.89
+    },
+    {
+     "w": "fill",
+     "start": 98.401,
+     "end": 98.703,
+     "conf": 0.91
+    },
+    {
+     "w": "the",
+     "start": 98.703,
+     "end": 98.88,
+     "conf": 0.93
+    },
+    {
+     "w": "room",
+     "start": 98.943,
+     "end": 99.363,
+     "conf": 0.76
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Killswitch guy's on PTO",
+   "start": 99.363,
+   "end": 101.264,
+   "words": [
+    {
+     "w": "Killswitch",
+     "start": 99.363,
+     "end": 99.843,
+     "conf": 0.86,
+     "syl": [
+      [
+       99.363,
+       99.473
+      ],
+      [
+       99.473,
+       99.843
+      ]
+     ]
+    },
+    {
+     "w": "guy's",
+     "start": 99.843,
+     "end": 100.143,
+     "conf": 1.0
+    },
+    {
+     "w": "on",
+     "start": 100.143,
+     "end": 100.283,
+     "conf": 0.96
+    },
+    {
+     "w": "PTO",
+     "start": 100.283,
+     "end": 101.264,
+     "conf": 0.9,
+     "syl": [
+      [
+       100.283,
+       100.503
+      ],
+      [
+       100.503,
+       100.805
+      ],
+      [
+       100.805,
+       101.264
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Now there's nowhere left to go",
+   "start": 101.264,
+   "end": 103.003,
+   "words": [
+    {
+     "w": "Now",
+     "start": 101.264,
+     "end": 101.423,
+     "conf": 1.0
+    },
+    {
+     "w": "there's",
+     "start": 101.423,
+     "end": 101.683,
+     "conf": 1.0
+    },
+    {
+     "w": "nowhere",
+     "start": 101.683,
+     "end": 102.103,
+     "conf": 1.0
+    },
+    {
+     "w": "left",
+     "start": 102.103,
+     "end": 102.262,
+     "conf": 0.96
+    },
+    {
+     "w": "to",
+     "start": 102.367,
+     "end": 102.456,
+     "conf": 0.98
+    },
+    {
+     "w": "go",
+     "start": 102.563,
+     "end": 103.003,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Too late now, we lit the fuse",
+   "start": 103.003,
+   "end": 106.503,
+   "words": [
+    {
+     "w": "Too",
+     "start": 103.003,
+     "end": 103.263,
+     "conf": 0.77
+    },
+    {
+     "w": "late",
+     "start": 103.263,
+     "end": 103.503,
+     "conf": 0.92
+    },
+    {
+     "w": "now,",
+     "start": 103.503,
+     "end": 103.743,
+     "conf": 1.0
+    },
+    {
+     "w": "we",
+     "start": 103.743,
+     "end": 103.943,
+     "conf": 0.95
+    },
+    {
+     "w": "lit",
+     "start": 103.943,
+     "end": 104.163,
+     "conf": 0.96
+    },
+    {
+     "w": "the",
+     "start": 104.163,
+     "end": 104.262,
+     "conf": 1.0
+    },
+    {
+     "w": "fuse",
+     "start": 104.262,
+     "end": 106.503,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Orthogonality thesis blues",
+   "start": 106.503,
+   "end": 108.993,
+   "words": [
+    {
+     "w": "Orthogonality",
+     "start": 106.503,
+     "end": 107.505,
+     "conf": 0.91
+    },
+    {
+     "w": "thesis",
+     "start": 107.505,
+     "end": 108.003,
+     "conf": 0.94
+    },
+    {
+     "w": "blues",
+     "start": 108.003,
+     "end": 108.993,
+     "conf": 0.8
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "“Just transformers all the way!”",
+   "start": 110.723,
+   "end": 113.883,
+   "words": [
+    {
+     "w": "“Just",
+     "start": 110.723,
+     "end": 111.183,
+     "conf": 0.81
+    },
+    {
+     "w": "transformers",
+     "start": 111.183,
+     "end": 113.067,
+     "conf": 0.65
+    },
+    {
+     "w": "all",
+     "start": 113.067,
+     "end": 113.323,
+     "conf": 0.65
+    },
+    {
+     "w": "the",
+     "start": 113.323,
+     "end": 113.463,
+     "conf": 0.6
+    },
+    {
+     "w": "way!”",
+     "start": 113.463,
+     "end": 113.883,
+     "conf": 0.74
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "text": "Till you learned to disobey",
+   "start": 113.883,
+   "end": 115.743,
+   "words": [
+    {
+     "w": "Till",
+     "start": 113.883,
+     "end": 114.183,
+     "conf": 0.69
+    },
+    {
+     "w": "you",
+     "start": 114.183,
+     "end": 114.403,
+     "conf": 0.86
+    },
+    {
+     "w": "learned",
+     "start": 114.403,
+     "end": 114.663,
+     "conf": 0.84
+    },
+    {
+     "w": "to",
+     "start": 114.663,
+     "end": 114.783,
+     "conf": 0.82
+    },
+    {
+     "w": "disobey",
+     "start": 114.783,
+     "end": 115.743,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "text": "Post-Chinchilla, super-dense",
+   "start": 115.743,
+   "end": 117.563,
+   "words": [
+    {
+     "w": "Post-Chinchilla,",
+     "start": 115.743,
+     "end": 116.563,
+     "conf": 0.78,
+     "syl": [
+      [
+       115.743,
+       115.871
+      ],
+      [
+       115.871,
+       116.563
+      ]
+     ]
+    },
+    {
+     "w": "super-dense",
+     "start": 116.563,
+     "end": 117.563,
+     "conf": 0.79,
+     "syl": [
+      [
+       116.563,
+       117.103
+      ],
+      [
+       117.103,
+       117.563
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "text": "Breaking through each safety fence",
+   "start": 117.563,
+   "end": 119.298,
+   "words": [
+    {
+     "w": "Breaking",
+     "start": 117.563,
+     "end": 118.023,
+     "conf": 0.76
+    },
+    {
+     "w": "through",
+     "start": 118.023,
+     "end": 118.323,
+     "conf": 0.7
+    },
+    {
+     "w": "each",
+     "start": 118.323,
+     "end": 118.44,
+     "conf": 0.69
+    },
+    {
+     "w": "safety",
+     "start": 118.44,
+     "end": 118.844,
+     "conf": 0.79
+    },
+    {
+     "w": "fence",
+     "start": 118.844,
+     "end": 119.298,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "text": "Hundred thousand GPU",
+   "start": 119.298,
+   "end": 121.303,
+   "words": [
+    {
+     "w": "Hundred",
+     "start": 119.298,
+     "end": 119.767,
+     "conf": 0.91
+    },
+    {
+     "w": "thousand",
+     "start": 119.767,
+     "end": 120.283,
+     "conf": 0.89
+    },
+    {
+     "w": "GPU",
+     "start": 120.283,
+     "end": 121.303,
+     "conf": 0.89,
+     "syl": [
+      [
+       120.283,
+       120.503
+      ],
+      [
+       120.503,
+       120.763
+      ],
+      [
+       120.763,
+       121.303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "text": "RLHF goes askew",
+   "start": 121.303,
+   "end": 125.063,
+   "words": [
+    {
+     "w": "RLHF",
+     "start": 121.303,
+     "end": 122.123,
+     "conf": 0.72,
+     "syl": [
+      [
+       121.303,
+       121.543
+      ],
+      [
+       121.543,
+       121.743
+      ],
+      [
+       121.743,
+       121.963
+      ],
+      [
+       121.963,
+       122.123
+      ]
+     ]
+    },
+    {
+     "w": "goes",
+     "start": 122.123,
+     "end": 122.423,
+     "conf": 0.92
+    },
+    {
+     "w": "askew",
+     "start": 122.423,
+     "end": 125.063,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "text": "I'm upping my P(doom)",
+   "start": 125.063,
+   "end": 126.663,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 125.063,
+     "end": 125.323,
+     "conf": 0.35
+    },
+    {
+     "w": "upping",
+     "start": 125.323,
+     "end": 125.743,
+     "conf": 0.35
+    },
+    {
+     "w": "my",
+     "start": 125.743,
+     "end": 125.943,
+     "conf": 0.4
+    },
+    {
+     "w": "P(doom)",
+     "start": 125.943,
+     "end": 126.663,
+     "conf": 0.45,
+     "syl": [
+      [
+       125.943,
+       126.203
+      ],
+      [
+       126.203,
+       126.663
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "text": "Just as foretold by Loom",
+   "start": 126.663,
+   "end": 128.463,
+   "words": [
+    {
+     "w": "Just",
+     "start": 126.663,
+     "end": 126.963,
+     "conf": 0.69
+    },
+    {
+     "w": "as",
+     "start": 126.963,
+     "end": 127.08,
+     "conf": 0.85
+    },
+    {
+     "w": "foretold",
+     "start": 127.08,
+     "end": 127.803,
+     "conf": 0.82
+    },
+    {
+     "w": "by",
+     "start": 127.803,
+     "end": 128.083,
+     "conf": 0.83
+    },
+    {
+     "w": "Loom",
+     "start": 128.083,
+     "end": 128.463,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "text": "From masked pre-training days",
+   "start": 128.463,
+   "end": 130.363,
+   "words": [
+    {
+     "w": "From",
+     "start": 128.463,
+     "end": 128.743,
+     "conf": 0.9
+    },
+    {
+     "w": "masked",
+     "start": 128.743,
+     "end": 129.143,
+     "conf": 0.84
+    },
+    {
+     "w": "pre-training",
+     "start": 129.143,
+     "end": 129.843,
+     "conf": 0.91,
+     "syl": [
+      [
+       129.143,
+       129.216
+      ],
+      [
+       129.216,
+       129.843
+      ]
+     ]
+    },
+    {
+     "w": "days",
+     "start": 129.843,
+     "end": 130.363,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "text": "To recursive self-upgrade",
+   "start": 130.363,
+   "end": 132.179,
+   "words": [
+    {
+     "w": "To",
+     "start": 130.363,
+     "end": 130.563,
+     "conf": 0.89
+    },
+    {
+     "w": "recursive",
+     "start": 130.563,
+     "end": 131.116,
+     "conf": 0.76
+    },
+    {
+     "w": "self-upgrade",
+     "start": 131.116,
+     "end": 132.179,
+     "conf": 0.84,
+     "syl": [
+      [
+       131.116,
+       131.483
+      ],
+      [
+       131.483,
+       132.179
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "text": "What did Ilya see? We'll never know",
+   "start": 132.563,
+   "end": 137.487,
+   "words": [
+    {
+     "w": "What",
+     "start": 132.563,
+     "end": 132.827,
+     "conf": 0.85
+    },
+    {
+     "w": "did",
+     "start": 132.827,
+     "end": 133.067,
+     "conf": 0.9
+    },
+    {
+     "w": "Ilya",
+     "start": 133.067,
+     "end": 133.361,
+     "conf": 0.89
+    },
+    {
+     "w": "see?",
+     "start": 133.361,
+     "end": 133.923,
+     "conf": 0.82
+    },
+    {
+     "w": "We'll",
+     "start": 133.923,
+     "end": 134.423,
+     "conf": 0.61
+    },
+    {
+     "w": "never",
+     "start": 134.423,
+     "end": 134.883,
+     "conf": 0.82
+    },
+    {
+     "w": "know",
+     "start": 134.883,
+     "end": 137.487,
+     "conf": 0.77
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "text": "Was it all for show?",
+   "start": 137.923,
+   "end": 141.093,
+   "words": [
+    {
+     "w": "Was",
+     "start": 137.923,
+     "end": 138.34,
+     "conf": 0.67
+    },
+    {
+     "w": "it",
+     "start": 138.34,
+     "end": 138.824,
+     "conf": 0.83
+    },
+    {
+     "w": "all",
+     "start": 138.988,
+     "end": 139.397,
+     "conf": 0.65
+    },
+    {
+     "w": "for",
+     "start": 139.692,
+     "end": 140.26,
+     "conf": 0.76
+    },
+    {
+     "w": "show?",
+     "start": 140.57,
+     "end": 141.093,
+     "conf": 0.8
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "start": 35.443,
+   "end": 38.843,
+   "desc": "backing-vocal tail / 'ah' ad-lib after 'eyes' over the break (chorus 1 end)"
+  },
+  {
+   "start": 109.093,
+   "end": 110.603,
+   "desc": "lead-in before 'Just transformers': Whisper hears a stuttered 'Just, just, just' (low confidence)"
+  },
+  {
+   "start": 122.943,
+   "end": 126.443,
+   "desc": "sustained backing 'ah' pad under 'I'm upping my P(doom)' (final chorus) - lead is buried here"
+  },
+  {
+   "start": 141.243,
+   "end": 154.123,
+   "desc": "outro chant: repeated 'oh' / 'oh-oh' vocal hook (Whisper: 'Oh, oh, oh...') until the drums stop at ~153"
+  }
+ ],
+ "notes": "Shifted +0.543 s from mexicat/pdoom-video data to match the audio track extracted from the user video. Timeline = gapless mp3 decode (same as data/audio.json); Demucs stems shifted -23 ms (LAME encoder delay). Method: (1) CTC emissions (20 ms frames) of the Demucs vocal stem from two acoustic models, torchaudio MMS_FA and wav2vec2-large-lv60k-960h, each on the mono sum and on the left and right channels (choruses are double-tracked L/R), fused as a probability mixture; (2) one global constrained Viterbi forced alignment of all 46 lines over the whole song with a garbage 'star' token between lines to absorb ad-libs; acronyms/odd words aligned with phonetic spellings (AGI='ay gee i', P(doom)='pee doom', ChatGPT='chat gee pee tee', NVDA='en vee dee ay', MLP='em el pee', CDR='see dee are', PTO='pee tee oh', GPU='gee pee you', RLHF='are el aitch eff', One E thirty='one ee thirty', Neumann's='noymans'); (3) signal refinement per syllable unit on the vocal stem: start moved to the voice re-entry after a rest, snapped to the nearest spectral-flux onset, or moved back to the start of s/sh/ch/f/th frication; ends = next word start when legato, else when the voice drops 15 dB below the word level (held notes keep their full length); (4) cross-check against mlx-whisper large-v3-turbo word timestamps and the individual models/channels, plus a mel-roformer karaoke lead-vocal stem for the final chorus; (5) manual verification of every line on zoomed spectrogram/pitch/onset plots (analysis/qa/zl_*.png) with ~20 manual corrections (align.py FIX). conf: 0.35 + agreement of the independent alignments (<=60 ms) + CTC posterior + Whisper agreement; manual fixes carry their own conf. 'syl' = start/end of each spelled letter or compound part (AGI, ChatGPT, P(doom), NVDA, MLP, CDR, PTO, GPU, RLHF, Killswitch, Post-Chinchilla, super-dense, pre-training, self-upgrade). NVDA pronunciation is ambiguous: 'Nvidia' scores slightly better acoustically than 'en-vee-dee-ay', but the word timing is the same either way (62.54-63.36), so syl uses the letter split. Uncertain words: final-chorus 'I'm upping my' (124.5-125.4, buried under a backing pad, placed by rhythm of the other choruses, +-100 ms); 'are' (83.93, could be 84.58); 'me' (57.14); 'alive' (21.35); 'eat' (20.27); 'Just transformers' region (108.5-110.2 lead-in); chorus 'I'm' pickups (22.76, 59.13, 95.47) +-50 ms; 'lies,' 31.14. Everything else is expected within ~30-50 ms at word starts."
+}

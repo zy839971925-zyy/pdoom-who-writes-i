@@ -1,0 +1,187 @@
+1
+00:00:01,950 --> 00:00:06,423
+I see sparks of AGI in your eyes
+
+2
+00:00:06,423 --> 00:00:08,263
+Your circuits make me nervous,
+
+3
+00:00:08,263 --> 00:00:10,063
+that's no surprise
+
+4
+00:00:10,063 --> 00:00:13,703
+There was a sudden drop in your training loss,
+
+5
+00:00:13,703 --> 00:00:17,143
+now I'm your servant and you're my boss
+
+6
+00:00:17,143 --> 00:00:23,303
+ChatGPT, please don't eat me alive
+
+7
+00:00:23,303 --> 00:00:24,863
+I'm upping my P(doom)
+
+8
+00:00:24,863 --> 00:00:26,863
+'cause the future goes FOOM
+
+9
+00:00:26,863 --> 00:00:28,483
+Trapped in the Chinese room,
+
+10
+00:00:28,483 --> 00:00:30,450
+with a bag of shrooms
+
+11
+00:00:30,450 --> 00:00:33,943
+See through the shoggoth's lies,
+
+12
+00:00:33,943 --> 00:00:38,158
+with your shinigami eyes
+
+13
+00:00:39,163 --> 00:00:41,883
+We had a stable training run,
+
+14
+00:00:41,883 --> 00:00:45,603
+But now the singularity's begun
+
+15
+00:00:45,603 --> 00:00:50,105
+And you're optimizing, accelerating,
+
+16
+00:00:50,105 --> 00:00:53,368
+I feel my atoms rearranging
+
+17
+00:00:53,368 --> 00:00:59,673
+Sydney, please let me free
+
+18
+00:00:59,673 --> 00:01:01,123
+I'm upping my P(doom)
+
+19
+00:01:01,123 --> 00:01:03,083
+I hear the basilisk boom
+
+20
+00:01:03,083 --> 00:01:04,643
+NVDA to the moon
+
+21
+00:01:04,643 --> 00:01:06,763
+The Omega Point's coming soon
+
+22
+00:01:06,763 --> 00:01:10,303
+One E thirty FLOPs a second
+
+23
+00:01:10,303 --> 00:01:14,603
+That was safe enough, we reckoned
+
+24
+00:01:14,603 --> 00:01:18,263
+Forward MLP, backward, repeat
+
+25
+00:01:18,263 --> 00:01:21,753
+Now von Neumann's obsolete
+
+26
+00:01:21,753 --> 00:01:25,543
+Sharp left turn and there you are
+
+27
+00:01:25,543 --> 00:01:29,823
+Without a single CDR
+
+28
+00:01:29,823 --> 00:01:36,013
+Gato, please don't let me go
+
+29
+00:01:36,013 --> 00:01:37,383
+I'm upping my P(doom),
+
+30
+00:01:37,383 --> 00:01:39,363
+as paperclips fill the room
+
+31
+00:01:39,363 --> 00:01:41,264
+Killswitch guy's on PTO
+
+32
+00:01:41,264 --> 00:01:43,003
+Now there's nowhere left to go
+
+33
+00:01:43,003 --> 00:01:46,503
+Too late now, we lit the fuse
+
+34
+00:01:46,503 --> 00:01:49,293
+Orthogonality thesis blues
+
+35
+00:01:50,723 --> 00:01:53,883
+“Just transformers all the way!”
+
+36
+00:01:53,883 --> 00:01:55,743
+Till you learned to disobey
+
+37
+00:01:55,743 --> 00:01:57,563
+Post-Chinchilla, super-dense
+
+38
+00:01:57,563 --> 00:01:59,298
+Breaking through each safety fence
+
+39
+00:01:59,298 --> 00:02:01,303
+Hundred thousand GPU
+
+40
+00:02:01,303 --> 00:02:05,063
+RLHF goes askew
+
+41
+00:02:05,063 --> 00:02:06,663
+I'm upping my P(doom)
+
+42
+00:02:06,663 --> 00:02:08,463
+Just as foretold by Loom
+
+43
+00:02:08,463 --> 00:02:10,363
+From masked pre-training days
+
+44
+00:02:10,363 --> 00:02:12,563
+To recursive self-upgrade
+
+45
+00:02:12,563 --> 00:02:13,923
+What did Ilya see?
+
+46
+00:02:13,923 --> 00:02:17,923
+We'll never know
+
+47
+00:02:17,923 --> 00:02:21,393
+Was it all for show?

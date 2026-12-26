@@ -1,0 +1,29 @@
+.DS_Store
+node_modules/
+.vite/
+
+# renders
+out/
+
+# analysis: Python env, model weights, stems and intermediates (regenerable, large)
+analysis/.venv/
+analysis/.cache/
+analysis/__pycache__/
+analysis/stems/
+analysis/work/
+analysis/qa/
+
+*.mp4
+
+# Local audio: not distributed under the source license
+audio/*.mp3
+audio/*.m4a
+audio/*.wav
+audio/*.aac
+audio/*.ogg
+audio/*.flac
+audio/*.opus
+*.mov
+*.webm
+*.mkv
+*.avi
